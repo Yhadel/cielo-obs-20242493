@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">cielo-obs-20242493</string>
+    <string name="title_activity_main">cielo-obs-20242493</string>
+    <string name="package_name">com.yhadel.cieloobs20242493</string>
+    <string name="custom_url_scheme">com.yhadel.cieloobs20242493</string>
+</resources>
